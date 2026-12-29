@@ -4,7 +4,7 @@
 5:I[1304,[],"ClientPageRoot"]
 6:"static/chunks/c15bf2b0-c080c4e45c5fb392.js"
 7:"static/chunks/50-dec1ec5f1a03e018.js"
-8:"static/chunks/app/page-4bf3ec58dd440d97.js"
+8:"static/chunks/app/page-874aba5dda0c0fe5.js"
 9:I[1328,["592","$6","50","$7","974","$8"],"default"]
 c:I[484,[],"OutletBoundary"]
 d:"$Sreact.suspense"
