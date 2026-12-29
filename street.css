@@ -1,0 +1,17 @@
+#streetOpen{margin-left:9px;background:#14212d;color:#ffde99;border:1px solid #ffd99991}
+#streetOpen:hover{background:#ffd999;color:#10111c}
+#neighbourhood{position:absolute;inset:0;pointer-events:none;z-index:2;color:#fff0cf}
+#neighbourhood button{pointer-events:auto;border-radius:32px;min-height:44px;padding:0 18px;font:bold 14px Arial;color:inherit;background:#0e101deb;border:1px solid #ffd69366}
+#neighbourhood .returnCity{position:absolute;top:5%;right:5%}
+#neighbourhood .stops{display:flex;position:absolute;left:50%;bottom:17%;transform:translateX(-50%);gap:6px;white-space:nowrap}
+#neighbourhood button:is(:hover,[aria-pressed=true]){background:#ffd998;color:#14101f}
+#neighbourhood h2{position:absolute;top:6%;left:6%;text-shadow:0 2px 14px #100d20;font:400 clamp(20px,3vw,48px) Cinzel,Georgia;letter-spacing:-.04em;margin:0}
+body:has(.onStreet) .quick,.onStreet #towerTitle{display:none}
+.onStreet #shade{background:linear-gradient(180deg,#10132c91,transparent 26%,transparent 68%,#0b0819ad)}
+@media(max-width:760px){
+ #streetOpen{padding-inline:11px}
+ #neighbourhood .stops{bottom:13%}
+ #neighbourhood button{padding:0 12px;font-size:12px}
+ #neighbourhood h2{top:5.7%}
+}
+@media(max-height:540px){#neighbourhood .stops{bottom:24%}}

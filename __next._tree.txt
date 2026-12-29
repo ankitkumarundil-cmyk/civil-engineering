@@ -1,0 +1,4 @@
+:HL["/civil-engineering/_next/static/css/b07fcba935e2390b.css","style"]
+:HL["/civil-engineering/_next/static/css/bb39d2dab7f112ed.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"VpW7M0voTBDRoEAYh6UJe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

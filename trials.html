@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trials of the Gods · Form &amp; Force</title><link rel="icon" href="/civil-engineering/favicon.svg"><link rel="stylesheet" href="/civil-engineering/trials.css">
+</head><body>
+<header><a href="/">← Form &amp; Force</a><div id="progress"></div><button id="motion">Pause motion</button></header>
+<main>
+<div class="heading"><h1>Trials <i>of the</i> Gods</h1><strong id="crown" hidden>♛ Crown of Olympus</strong></div>
+<nav aria-label="Guardian trials"></nav>
+<div class="layout">
+<section id="scene" aria-label="3D engineering challenge">
+<div id="guardian" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<canvas aria-label="Drag horizontally to turn the model"></canvas>
+<button id="consult" aria-expanded="false" aria-controls="counsel">✧ Ask</button><div id="counsel" hidden><button aria-label="Close hint">×</button><small></small><p></p></div>
+<div class="door left"></div><div class="door right"></div>
+<div class="stamp"><span id="number"></span><span id="state"></span></div>
+<div class="camera"><button aria-label="Rotate left">↶</button><span>Drag to rotate</span><button aria-label="Rotate right">↷</button></div>
+</section>
+<section class="panel">
+<div class="name"><div><small id="task"></small><h2></h2></div><button id="voice"></button></div>
+<p id="speech"></p><p id="goal"></p>
+<div id="inputs"></div>
+<div class="budget"><span>Gold used</span><meter min="0"></meter><output id="gold"></output></div>
+<div id="actions"><button id="run">Run trial</button><button id="reset">Reset design</button></div>
+<div id="report" role="status" hidden></div>
+<button id="next" hidden></button>
+<details><summary>Engineering notes</summary><p id="math"></p></details>
+</section>
+</div>
+<footer><span id="save"></span> <span>Simplified educational models · Motion exaggerated</span></footer>
+</main><audio preload="none"></audio>
+<script type="module" src="/civil-engineering/trials.js"></script></body></html>
